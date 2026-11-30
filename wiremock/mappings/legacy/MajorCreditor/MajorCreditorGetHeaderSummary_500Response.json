@@ -4,13 +4,13 @@
     "urlPathPattern": "/opal",
     "queryParameters": {
       "actionType": {
-        "equalTo": "LIBRA.get_major_creditor_account_header_summary"
+        "matches": "^(?:LIBRA\\.get_major_creditor_account_header_summary|getMajorCreditorAccountHeaderSummary)$"
       }
     },
     "bodyPatterns": [
       {
         "matchesJsonPath": {
-          "expression": "$.creditorAccountId",
+          "expression": "$.creditor_account_id",
           "equalTo": "500"
         }
       }

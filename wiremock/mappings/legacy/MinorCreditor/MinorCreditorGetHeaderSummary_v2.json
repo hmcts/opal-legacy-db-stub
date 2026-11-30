@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPathPattern": "/opal",
+    "queryParameters": {
+      "actionType": {
+        "matches": "^(?:LIBRA\\.get_minor_creditors_account_header_summary|getMinorCreditorAccountHeaderSummary)$"
+      }
+    },
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": {
+          "expression": "$.creditor_account_id",
+          "equalTo": "99000000000802"
+        }
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/xml"
+    },
+    "bodyFileName": "legacy/MinorCreditor/getMinorCreditorHeaderSummary_v2.xml"
+  }
+}
