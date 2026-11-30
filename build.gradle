@@ -112,7 +112,7 @@ tasks.register('smoke', Test) {
 
 checkstyle {
   maxWarnings = 0
-  toolVersion = '14.4.0'
+  toolVersion = '14.5.0'
   getConfigDirectory().set(new File(rootDir, 'config/checkstyle'))
 }
 
